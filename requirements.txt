@@ -1,0 +1,4 @@
+numpy>=1.24
+torch>=2.0
+scipy>=1.10          # optional: Hungarian matching for MCC (greedy fallback built in)
+adventure>=1.7       # only for the real-game benches (bench_state_lift, bench_surgery_*)
